@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>React Hydration Demo</title>
+    <style>
+        div.plain {
+            text-align: "center";
+            margin-top: "50px"; 
+        } 
+    </style>
+</head>
+
+<body>
+    <div class="plain">This is a header section.</div>
+    <div id="root"><!--SSR_CONTENT--></div>
+    <div class="plain">This is a content section.</div>
+    <div class="plain">This is a footer section.</div>
+    <script type="module" src="./client.js"></script>
+</body>
+
+</html>

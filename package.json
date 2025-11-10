@@ -1,0 +1,24 @@
+{
+  "name": "react-hydration-demo",
+  "version": "1.0.0",
+  "description": "React Hydration Demo Project",
+  "type": "module",
+  "scripts": {
+    "dev": "parcel src/index.html",
+    "build": "parcel build src/index.html --dist-dir dist/client",
+    "serve": "node -r esbuild-register server.js",
+    "start": "npm run build && npm run serve"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "esbuild-register": "^3.6.0",
+    "express": "^5.1.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "parcel": "^2.16.1"
+  }
+}
